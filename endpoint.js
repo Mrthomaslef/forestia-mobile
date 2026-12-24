@@ -1,1 +1,1 @@
-window.FORESTIA_ENDPOINT = {"tunnelUrl": "https://surprise-career-execute-oven.trycloudflare.com", "lanUrl": "http://192.168.1.111:8791", "engine": "scummvm-director-wasm", "port": 8791, "updatedAt": "2026-11-29T10:22:38.192642+00:00"};
+window.FORESTIA_ENDPOINT = {"tunnelUrl": "https://symptoms-rated-sox-organizational.trycloudflare.com", "lanUrl": "http://192.168.1.138:8791", "engine": "scummvm-director-wasm", "port": 8791, "updatedAt": "2026-12-24T06:15:00.482766+00:00"};
